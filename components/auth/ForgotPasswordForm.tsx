@@ -95,9 +95,11 @@ export const ForgotPasswordForm: React.FC = () => {
           )}
 
           <div className="flex flex-col gap-1.5">
-            <label className="text-[11px] font-semibold text-slate-300">Email Address</label>
+            <label htmlFor="reset-email" className="text-[11px] font-semibold text-slate-300">Email Address</label>
             <input
+              id="reset-email"
               type="email"
+              autoComplete="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
